@@ -1,4 +1,4 @@
-## Party and representation parser (parseRepresentation.js)
+## Party and representation parser (parseRepresentation.ts)
 
 This parser extracts
 * Participants in a proceeding (parties)
