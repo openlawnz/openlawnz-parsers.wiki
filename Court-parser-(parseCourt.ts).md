@@ -1,4 +1,4 @@
-## Court parser (parseCourt.js)
+## Court parser (parseCourt.ts)
 
 Assigns a Court to a case.
 
