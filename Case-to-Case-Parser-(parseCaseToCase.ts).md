@@ -1,4 +1,4 @@
-## Case to Case Parser (parseCaseToCase.js)
+## Case to Case Parser (parseCaseToCase.ts)
 
 Search through all cases and all citations
 For each citation that exists in the database, search through each case text to see if its there
